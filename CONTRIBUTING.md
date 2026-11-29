@@ -38,4 +38,6 @@ This repository uses [Entire](https://docs.entire.com/) to capture coding-agent 
    entire checkpoint list
    ```
 
+Check `entire checkpoint list --outgoing` to see whether checkpoints are still waiting to sync. By default, Entire syncs them with the configured Git remote when you push. Check that destination first: checkpoints can contain prompts and transcripts, and a public remote makes them public too. To review the session before sharing it, use `entire checkpoint explain <checkpoint-id>`.
+
 For setup details and other supported agents, see the [Entire quickstart](https://docs.entire.com/quickstart) and [agent integrations](https://docs.entire.com/agents/overview).
