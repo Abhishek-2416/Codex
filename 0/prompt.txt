@@ -1,0 +1,7 @@
+<environment_context>
+  <cwd>/Users/abhishekalimchandani/Desktop/Desktop Cleanup/Codex-Workshop</cwd>
+  <shell>zsh</shell>
+  <current_date>2026-11-29</current_date>
+  <timezone>Asia/Kolkata</timezone>
+  <filesystem><workspace_roots><root>/Users/abhishekalimchandani/Desktop/Desktop Cleanup/Codex-Workshop</root></workspace_roots><permission_profile type="managed"><file_system type="restricted"><entry access="read"><special>:root</special></entry><entry access="write"><path>/Users/abhishekalimchandani/Desktop/Desktop Cleanup/Codex-Workshop</path></entry><entry access="write"><special>:slash_tmp</special></entry><entry access="write"><special>:tmpdir</special></entry><entry access="read"><path>/Users/abhishekalimchandani/Desktop/Desktop Cleanup/Codex-Workshop/.git</path></entry><entry access="read"><path>/Users/abhishekalimchandani/Desktop/Desktop Cleanup/Codex-Workshop/.agents</path></entry><entry access="read"><path>/Users/abhishekalimchandani/Desktop/Desktop Cleanup/Codex-Workshop/.codex</path></entry><entry access="read"><path>/Users/abhishekalimchandani/Desktop/Desktop Cleanup/Codex-Workshop/.aws</path></entry></file_system></permission_profile></filesystem>
+</environment_context>
